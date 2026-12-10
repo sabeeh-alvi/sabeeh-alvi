@@ -1,9 +1,9 @@
 # Hi, I'm Sabeeh Alvi 👋
 
 **IT Support | Technical Support | Troubleshooting**  
-Mississauga, Ontario, Canada · [LinkedIn](https://linkedin.com/in/sabeeh) · [GitHub](https://github.com/sabeeh-alvi)
+Mississauga, Ontario, Canada · [LinkedIn](https://linkedin.com/in/sabeeh) 
 
-I’m an IT-focused professional with experience supporting medical staff with computers, tablets, printers, hardware, software, and database systems at University Health Network, alongside Android device configuration and technical issue investigation at Miipe. I enjoy methodical troubleshooting, helping users, and turning findings into clear documentation.
+I’m an IT-focused professional with experience supporting medical staff with computers, tablets, printers, hardware, software, and database systems, alongside Android device configuration and technical issue investigation. I enjoy methodical troubleshooting, helping users, and turning findings into clear documentation.
 
 My portfolio priority is **technical support first, QA and issue investigation second, AWS/cloud foundations third**.
 
@@ -18,16 +18,16 @@ My portfolio priority is **technical support first, QA and issue investigation s
 - **Automation & Version Control:** Python fundamentals, Git, GitHub, GitHub Actions, YAML
 
 ## 💼 Experience Highlights
-- **University Health Network — Research Analyst (IT Admin & Technical Support), 2014–2016:** Supported medical staff with computer, tablet, printer, hardware, software, and database issues; maintained systems and created troubleshooting guides.
-- **Miipe Quality Solutions Inc. — QA Analyst (Mobile Tester), 2022–2024:** Configured and troubleshot Android smartphones; investigated network, database, website, and app behavior; documented test cases and defects.
+- **Research Analyst (IT Admin & Technical Support):** Supported medical staff with computer, tablet, printer, hardware, software, and database issues; maintained systems and created troubleshooting guides.
+- **QA Analyst (Mobile Tester):** Configured and troubleshot Android smartphones; investigated network, database, website, and app behavior; documented test cases and defects.
 
 ## ⭐ Featured Portfolio
 
 ### 1. IT Support & Troubleshooting
-My professional support experience includes end-user assistance, device/software troubleshooting, database and application investigation, and technical documentation. See my [CV](https://tiny.cc/sabeeh-alvi).
+My professional support experience includes end-user assistance, device/software troubleshooting, database and application investigation, and technical documentation. 
 
 ### 2. QA & Issue Investigation
-At Miipe, I investigated Android device, network, database, website, and application behavior and recorded test cases and defects. This background supports structured technical troubleshooting and clear issue reporting.
+I investigated Android device, network, database, website, and application behavior and recorded test cases and defects. This background supports structured technical troubleshooting and clear issue reporting.
 
 ### 3. AWS / Cloud Learning Projects
 - **[AWS VPC and EC2 Infrastructure Design](https://github.com/sabeeh-alvi/aws-vpc-ec2-infrastructure):** Documented VPC, subnet, routing, security group, EC2, and CloudFormation concepts, including configuration and troubleshooting considerations.
@@ -53,7 +53,7 @@ At Miipe, I investigated Android device, network, database, website, and applica
 - CompTIA Network+ Prep — Gale ed2go (2022)
 - Advanced CompTIA A+ Prep — Gale ed2go (2021)
 
-**Education:** Honours Bachelor of Science, University of Guelph (2009)
+**Education:** Honours Bachelor of Science
 
 ## 🎯 Career Focus
 Seeking opportunities in **IT Support, Help Desk / Service Desk, Desktop Support, Technical Support, Application Support, and junior IT operations**. QA is secondary; AWS/cloud remains an ongoing learning focus.
